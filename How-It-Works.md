@@ -25,7 +25,7 @@
 
 ## `/tools` Architecture  
 | **Tools**     | **Description** |  
-|--------------|-----------------|  
+|---------------|-----------------|  
 | **Scanners**  | Performs `Nmap` scan on all honeypot networks, `Nikto` scan on all HTTP honeypots, and `WP-Scan` on WordPress honeypots |  
 | **msf Scan**  | Finds related `Metasploit modules` for the discovered CVEs |  
 ---
