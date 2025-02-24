@@ -32,3 +32,4 @@
   - [/configs Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#configs-architecture)
 
 - [Contributing Guidelines](https://github.com/3rr0r-505/HoneyPott3r/wiki/Contributing-Guidelines)
+- [Project Artwork](https://github.com/3rr0r-505/HoneyPott3r/wiki/Project-Artwork)
