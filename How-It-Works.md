@@ -37,3 +37,4 @@
 | **Mongo Loader**  | Stores the structured reports in MongoDB |  
 ---
 
+## `/configs` Architecture  
