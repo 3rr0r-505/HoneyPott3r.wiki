@@ -18,13 +18,13 @@
 
 ## ⚙️ Tools Installation Guide  
 
-### 🔹 Netcat Installation  
+### Netcat Installation  
 ```bash
 sudo apt install netcat
 ```
 ----
 
-### 🔹 Trivy Installation
+### Trivy Installation
 ```bash
 sudo apt-get install wget apt-transport-https gnupg lsb-release
 wget -qO - https://aquasecurity.github.io/trivy-repo/deb/public.key | sudo apt-key add -
@@ -39,7 +39,7 @@ sudo dpkg -i trivy_0.18.3_Linux-64bit.deb
 ```
 ---
 
-### 🔹 Bandit Installation
+### Bandit Installation
 ```bash
 pip install bandit
 ```
@@ -49,7 +49,7 @@ sudo apt install python3-bandit
 ```
 ---
 
-### 🔹 Safety-cli Installation
+### Safety-cli Installation
 ```bash
 pip install safety
 ```
@@ -61,32 +61,32 @@ echo 'export PATH=$HOME/.local/bin:$PATH' >> ~/.bashrc && source ~/.bashrc
 - Check the pipx path using, `pipx environment`. Then restart the system.
 ---
 
-### 🔹 Hping3 Installation
+### Hping3 Installation
 ```bash
 sudo apt install hping3
 ```
 ---
 
-### 🔹 Slowhttptest Installation
+### Slowhttptest Installation
 ```bash
 sudo apt install slowhttptest
 ```
 ---
 
 ## 🔍 Tools Used for Scanning
-### 🔹 Nmap Installation
+### Nmap Installation
 ```bash
 sudo apt install nmap
 ```
 ---
 
-### 🔹 Nikto Installation
+### Nikto Installation
 ```bash
 sudo apt install nikto
 ```
 ---
 
-### 🔹 WP-Scan Installation
+### WP-Scan Installation
 ```bash
 sudo apt install wpscan
 ```
@@ -98,7 +98,7 @@ sudo gem install wpscan
 ```
 ---
 
-### 🔹 Metasploit-Framework Installation
+### Metasploit-Framework Installation
 ```bash
 curl https://raw.githubusercontent.com/rapid7/metasploit-omnibus/master/config/templates/metasploit-framework-wrappers/msfupdate.erb > msfinstall && \ chmod 755 msfinstall && \
 ./msfinstall
