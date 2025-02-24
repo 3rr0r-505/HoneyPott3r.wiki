@@ -1,0 +1,32 @@
+# 🛠️ Complete Breakdown of HoneyPott3r  
+
+## Tool Architecture  
+| **Directory / Files** | **Description** |  
+|-----------------------|-----------------|  
+| `main.py`             | Entry point of the tool |  
+| `/modules`            | Contains different attack module scripts |  
+| `/tools`              | Integrates various scanner tools (e.g., Nmap, Nikto, WP-Scan, Metasploit) |  
+| `/utils`              | Utility scripts for handling tasks |  
+| `/configs`            | Configuration files for tool settings |  
+
+---
+
+## `/modules` Architecture  
+| **Module**               | **Description** |  
+|--------------------------|-----------------|  
+| **Honeypot Detection**   | Captures banners of honeypots and matches them with known signatures |  
+| **Code Injection**       | Identifies injection vulnerabilities in the honeypot |  
+| **Data Leakage**         | Detects sensitive data exposure in honeypots |  
+| **Log Evasion**          | Floods logs to obfuscate actual attack activities |  
+| **Privilege Escalation** | Assesses Docker container security and checks for related CVEs |  
+| **Reverse Exploitation** | Analyzes the honeypot's codebase to find vulnerabilities in code and dependencies |  
+| **DoS Simulation**       | Performs SYN flood & Slowloris attacks to test honeypot resilience |  
+---
+
+## `/tools` Architecture  
+| **Tools**     | **Description** |  
+|--------------|-----------------|  
+| **Scanners**  | Performs `Nmap` scan on all honeypot networks, `Nikto` scan on all HTTP honeypots, and `WP-Scan` on WordPress honeypots |  
+| **msf Scan**  | Finds related `Metasploit modules` for the discovered CVEs |  
+---
+
