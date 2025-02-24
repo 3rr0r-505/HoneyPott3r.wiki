@@ -1,4 +1,4 @@
-# HoneyPott3r - Python Honeypot Vulnerability Scanner Project
+# HoneyPott3r - Python Honeypot Vulnerability Scanner
 **HoneyPott3r** is a tool designed to identify and analyze vulnerabilities in popular honeypot frameworks. It leverages integrated Kali Linux tools and custom attack vectors to simulate real-world threats, enabling researchers and security teams to test the resilience of their honeypots effectively.
 
 ---
