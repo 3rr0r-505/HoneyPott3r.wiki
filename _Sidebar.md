@@ -1,4 +1,12 @@
 ## 📑Content
 - [Home](https://github.com/3rr0r-505/HoneyPott3r/wiki)
+  - [Project Overview](https://github.com/3rr0r-505/HoneyPott3r/wiki#project-overview)
+  - [Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki#installation)
+  - [Uninstallation](https://github.com/3rr0r-505/HoneyPott3r/wiki#uninstallation)
+  - [Legal Disclaimer](https://github.com/3rr0r-505/HoneyPott3r/wiki#legal-disclaimer)
+  - [License](https://github.com/3rr0r-505/HoneyPott3r/blob/main/LICENSE)
 - [About](https://github.com/3rr0r-505/HoneyPott3r/wiki/about)
   - [Project File Structure](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-file-structure)
+  - [Project Workflow](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-workflow)
+  - [Supported Honeypots and Protocols](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#supported-honeypots-and-protocols)
+  - [Project Features](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-features)
