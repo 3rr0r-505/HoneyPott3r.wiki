@@ -1,1 +1,1 @@
-©2025 HoneyPott3r. Developed by [@5pyD3R](https://github.com/3rr0r-505)
+© 2025 HoneyPott3r. Developed by [@5pyD3R](https://github.com/3rr0r-505). All rights reserved.
