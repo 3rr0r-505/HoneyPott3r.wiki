@@ -4,7 +4,7 @@
   - [Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki#installation)
   - [Uninstallation](https://github.com/3rr0r-505/HoneyPott3r/wiki#uninstallation)
   - [Legal Disclaimer](https://github.com/3rr0r-505/HoneyPott3r/wiki#legal-disclaimer)
-  - [License](https://github.com/3rr0r-505/HoneyPott3r/blob/main/LICENSE)
+  - [License](https://github.com/3rr0r-505/HoneyPott3r/wiki#license)
 - [About](https://github.com/3rr0r-505/HoneyPott3r/wiki/about)
   - [Project File Structure](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-file-structure)
   - [Project Workflow](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-workflow)
