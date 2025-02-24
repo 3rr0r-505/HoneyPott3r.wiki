@@ -38,3 +38,8 @@
 ---
 
 ## `/configs` Architecture  
+| **File**       | **Description** |  
+|---------------|----------------|  
+| **Signatures** | Contains honeypot signatures and banners |  
+| **Honeypots**  | Stores GitHub repository links of honeypots |  
+---
