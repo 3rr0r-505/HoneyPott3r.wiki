@@ -30,3 +30,10 @@
 | **msf Scan**  | Finds related `Metasploit modules` for the discovered CVEs |  
 ---
 
+## `/utils` Architecture  
+| **Utilities**     | **Description** |  
+|-------------------|-----------------|  
+| **Logger**        | Captures & stores real-time terminal outputs in a log file |  
+| **Mongo Loader**  | Stores the structured reports in MongoDB |  
+---
+
