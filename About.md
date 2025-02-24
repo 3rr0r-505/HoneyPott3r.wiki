@@ -53,11 +53,11 @@ Start Tool
    ↓
 Get User Input (Target IP/Range)
    ↓
-Network Scanning (e.g., Nmap, OpenVAS)
+Network Scanning (e.g., Nmap)
    ↓
 Analyze Responses for Honeypot Indicators
    ↓
-   ├── Detect Common Honeypot Frameworks (e.g., Cowrie, Dionaea)
+   ├── Detect Common Honeypot Frameworks (e.g., Cowrie, Conpot)
    │       ↓
    │   Match Honeypot Signatures (Banners, Ports, Behaviors)
    ↓
@@ -84,14 +84,18 @@ Here’s the list of honeypots for testing this project:
 
 | **Honeypot**  | **Supported Protocols**            | **Purpose**                                                                | **Repository**                                            |
 |---------------|------------------------------------|----------------------------------------------------------------------------|-----------------------------------------------------------|
-| **Cowrie**    | SSH, Telnet                        | Emulates SSH/Telnet to capture brute force attacks.                        | [GitHub Link](https://github.com/cowrie/cowrie)           |
-| **Kippo**     | SSH                                | Simulates a medium-interaction SSH server for attack logging and analysis. | [GitHub Link](https://github.com/desaster/kippo)          |
+| **Cowrie**    | SSH                                | Emulates SSH/Telnet to capture brute force attacks.                        | [GitHub Link](https://github.com/cowrie/cowrie)           |
+| **Conpot**    | HTTP                               | Emulates SCADA/ICS systems for industrial protocols.                       | [GitHub Link](https://github.com/mushorg/conpot)          |
+| **Wordpot**   | HTTP (WordPress)                   | Emulates WordPress installations for CMS-specific attacks.                 | [GitHub Link](https://github.com/gbrindisi/wordpot)       |
+
+
+<!-- | **Kippo**     | SSH                                | Simulates a medium-interaction SSH server for attack logging and analysis. | [GitHub Link](https://github.com/desaster/kippo)          |
 | **Glastopf**  | HTTP                               | Emulates vulnerable web servers to capture attack patterns.                | [GitHub Link](https://github.com/mushorg/glastopf)        |
 | **Dionaea**   | SMB, HTTP, FTP, TFTP, MSSQL, MySQL | Catches malware and collects samples for analysis.                         | [GitHub Link](https://github.com/DinoTools/dionaea)       |
 | **Conpot**    | Modbus, SNMP, BACnet, HTTP, FTP    | Emulates SCADA/ICS systems for industrial protocols.                       | [GitHub Link](https://github.com/mushorg/conpot)          |
 | **Wordpot**   | HTTP (WordPress)                   | Emulates WordPress installations for CMS-specific attacks.                 | [GitHub Link](https://github.com/gbrindisi/wordpot)       |
 | **T-Pot**     | Multi (Cowrie, Dionaea, etc.)      | Multi-honeypot platform for various protocols.                             | [GitHub Link](https://github.com/telekom-security/tpotce) |
-| **Honeyd**    | TCP, UDP, ICMP                     | Simulates multiple hosts and services on a network.                        | [GitHub Link](https://github.com/DataSoft/Honeyd)         |
+| **Honeyd**    | TCP, UDP, ICMP                     | Simulates multiple hosts and services on a network.                        | [GitHub Link](https://github.com/DataSoft/Honeyd)         |-->
 
 ---
 
