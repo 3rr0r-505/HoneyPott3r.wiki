@@ -30,3 +30,5 @@
   - [/tools Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#tools-architecture)
   - [/utils Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#utils-architecture)
   - [/configs Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#configs-architecture)
+
+- [Contributing Guidelines](https://github.com/3rr0r-505/HoneyPott3r/wiki/Contributing-Guidelines)
