@@ -28,3 +28,5 @@
   - [Framework Overview](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#framework-overview)
   - [/modules Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#modules-architecture)
   - [/tools Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#tools-architecture)
+  - [/utils Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#utils-architecture)
+  - [/configs Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#configs-architecture)
