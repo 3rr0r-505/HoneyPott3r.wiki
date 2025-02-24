@@ -10,3 +10,4 @@
   - [Project Workflow](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-workflow)
   - [Supported Honeypots and Protocols](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#supported-honeypots-and-protocols)
   - [Project Features](https://github.com/3rr0r-505/HoneyPott3r/wiki/about#project-features)
+- [Dependencies & Tools](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools)
