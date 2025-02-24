@@ -1,6 +1,6 @@
 # 🛠️ Complete Breakdown of HoneyPott3r  
 
-## Tool Architecture  
+## Framework Overview  
 | **Directory / Files** | **Description** |  
 |-----------------------|-----------------|  
 | `main.py`             | Entry point of the tool |  
