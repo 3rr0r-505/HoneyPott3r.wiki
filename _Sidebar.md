@@ -23,3 +23,8 @@
   - [Nikto Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#nikto-installation)
   - [WP-Scan Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#wp-scan-installation)
   - [Metasploit-Framework Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#metasploit-framework-installation)
+
+- [How It Works](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works)
+  - [Framework Overview](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#framework-overview)
+  - [/modules Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#modules-architecture)
+  - [/tools Architecture](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#tools-architecture)
