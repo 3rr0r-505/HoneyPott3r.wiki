@@ -1,19 +1,30 @@
-## Here's the list of tools used in the project:
-| Tools name | used for | Installation |
-|------------|----------|--------------|
-| Netcat | Capture the honeypot's banner for detection | [netcat installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#netcat-installation) |
+# 📑 Tools Used in the Project
 
-
+## 🔧 List of Tools  
+| **Tool Name**        | **Purpose**                                      | **Installation Guide**  |
+|----------------------|--------------------------------------------------|-------------------------|
+| Netcat               | Banner capturing for detection                   | [Netcat Installation](#netcat-installation) |
+| Trivy                | Docker image Vulnerability scanning              | [Trivy Installation](#trivy-installation) |
+| Bandit               | Honeypot codebase analysis                       | [Bandit Installation](#bandit-installation) |
+| Safety-cli           | Python package vulnerability scanning            | [Safety-cli Installation](#safety-cli-installation) |
+| Hping3               | SYN flood DoS attack simulation                  | [Hping3 Installation](#hping3-installation) |
+| Slowhttptest         | Slowloris DoS attack simulation                  | [Slowhttptest Installation](#slowhttptest-installation) |
+| Nmap                 | Honeypot Network scanning and reconnaissance     | [Nmap Installation](#nmap-installation) |
+| Nikto                | Web vulnerability scanning                       | [Nikto Installation](#nikto-installation) |
+| WPScan               | WordPress vulnerability scanning                 | [WP-Scan Installation](#wp-scan-installation) |
+| Metasploit-Framework | Finding related modules for exploitation         | [Metasploit Installation](#metasploit-framework-installation) |
 
 ---
-## Tools used in modules:
-### Netcat Installation
+
+## ⚙️ Tools Installation Guide  
+
+### 🔹 Netcat Installation  
 ```bash
 sudo apt install netcat
 ```
 ----
 
-### Trivy Installation
+### 🔹 Trivy Installation
 ```bash
 sudo apt-get install wget apt-transport-https gnupg lsb-release
 wget -qO - https://aquasecurity.github.io/trivy-repo/deb/public.key | sudo apt-key add -
@@ -28,7 +39,7 @@ sudo dpkg -i trivy_0.18.3_Linux-64bit.deb
 ```
 ---
 
-### Bandit Installation
+### 🔹 Bandit Installation
 ```bash
 pip install bandit
 ```
@@ -38,7 +49,7 @@ sudo apt install python3-bandit
 ```
 ---
 
-### Safety-cli Installation
+### 🔹 Safety-cli Installation
 ```bash
 pip install safety
 ```
@@ -46,36 +57,36 @@ or (using pipx)
 ```bash
 pipx install safety
 echo 'export PATH=$HOME/.local/bin:$PATH' >> ~/.bashrc && source ~/.bashrc
-```
-check the pipx path match by using `pipx environment`, then restart the system.
+``` 
+- Check the pipx path using, `pipx environment`. Then restart the system.
 ---
 
-### Hping3 Installation
+### 🔹 Hping3 Installation
 ```bash
 sudo apt install hping3
 ```
 ---
 
-### Slowhttptest Installation
+### 🔹 Slowhttptest Installation
 ```bash
 sudo apt install slowhttptest
 ```
 ---
 
-## Tools used for scanning:
-### Nmap Installation
+## 🔍 Tools Used for Scanning
+### 🔹 Nmap Installation
 ```bash
 sudo apt install nmap
 ```
 ---
 
-### Nikto Installation
+### 🔹 Nikto Installation
 ```bash
 sudo apt install nikto
 ```
 ---
 
-### WP-Scan Installation
+### 🔹 WP-Scan Installation
 ```bash
 sudo apt install wpscan
 ```
@@ -87,7 +98,7 @@ sudo gem install wpscan
 ```
 ---
 
-### Metasploit-Framework Installation
+### 🔹 Metasploit-Framework Installation
 ```bash
 curl https://raw.githubusercontent.com/rapid7/metasploit-omnibus/master/config/templates/metasploit-framework-wrappers/msfupdate.erb > msfinstall && \ chmod 755 msfinstall && \
 ./msfinstall
