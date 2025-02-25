@@ -38,8 +38,9 @@
 ---
 
 ## `/configs` Architecture  
-| **File**       | **Description** |  
-|---------------|----------------|  
-| **Signatures** | Contains honeypot signatures and banners |  
-| **Honeypots**  | Stores GitHub repository links of honeypots |  
+| **File**        | **Description** |  
+|-----------------|----------------|  
+| **Signatures**  | Contains honeypot signatures and banners |  
+| **Honeypots**   | Stores GitHub repository links of honeypots |
+| **Leakage-cmd** | Lists data leakage commands along with expected outputs | 
 ---
