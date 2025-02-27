@@ -24,6 +24,7 @@
   - [WP-Scan Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#wp-scan-installation)
   - [Metasploit-Framework Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#metasploit-framework-installation)
   - [MongoDB Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#mongodb-installation)
+  - [Docker Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki/Dependencies-&-Tools#docker-installation)
 
 - [How It Works](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works)
   - [Framework Overview](https://github.com/3rr0r-505/HoneyPott3r/wiki/How-It-Works#framework-overview)
