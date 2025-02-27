@@ -20,7 +20,7 @@
 
 ### Netcat Installation  
 ```bash
-sudo apt install netcat
+sudo apt install netcat-traditional
 ```
 ----
 
