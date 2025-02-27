@@ -1,6 +1,6 @@
 # HoneyPott3r - Python Honeypot Vulnerability Scanner
 
->### ⚙️ **This project is currently at version 1.0.0.**
+>### ⚙️ **This project is currently at version 1.0.0**
 
 <p align="center"> 
 <a href="https://www.python.org/"><img alt="" src="https://img.shields.io/badge/python-3.11%2B-blue?logo=python&logoColor=88d4d7"/></a>
