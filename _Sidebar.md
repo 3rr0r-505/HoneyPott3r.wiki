@@ -3,6 +3,7 @@
   - [Project Overview](https://github.com/3rr0r-505/HoneyPott3r/wiki#project-overview)
   - [Installation](https://github.com/3rr0r-505/HoneyPott3r/wiki#installation)
   - [Uninstallation](https://github.com/3rr0r-505/HoneyPott3r/wiki#uninstallation)
+  - [Dashboard](https://github.com/3rr0r-505/HoneyPott3r/wiki#dashboard)
   - [Legal Disclaimer](https://github.com/3rr0r-505/HoneyPott3r/wiki#legal-disclaimer)
   - [License](https://github.com/3rr0r-505/HoneyPott3r/wiki#license)
 
