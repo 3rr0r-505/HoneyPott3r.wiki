@@ -7,7 +7,8 @@
 | `/modules`            | Contains different attack module scripts |  
 | `/tools`              | Integrates various scanner tools (e.g., Nmap, Nikto, WP-Scan, Metasploit) |  
 | `/utils`              | Utility scripts for handling tasks |  
-| `/configs`            | Configuration files for tool settings |  
+| `/configs`            | Configuration files for tool settings |
+| `/dashboard`          | Web-based dashboard for viewing scan reports |
 
 ---
 
@@ -39,8 +40,16 @@
 
 ## `/configs` Architecture  
 | **File**        | **Description** |  
-|-----------------|----------------|  
+|-----------------|-----------------|  
 | **Signatures**  | Contains honeypot signatures and banners |  
 | **Honeypots**   | Stores GitHub repository links of honeypots |
 | **Leakage-cmd** | Lists data leakage commands along with expected outputs | 
 ---
+
+##`/dashboard` Architecture
+| **File**                     | **Description** |  
+|------------------------------|-----------------|
+| **dashboard.py**            | Flask script to run the dashboard server |
+| **templates/index.html**     | Template for listing all scan reports |
+| **templates/dashboard.html** | Template for displaying a summary view of a report |
+| **templates/report.html**    | Template for viewing the complete details of a report |
