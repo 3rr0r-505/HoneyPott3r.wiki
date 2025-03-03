@@ -2,19 +2,31 @@
 
 >### ⚙️ **This project is currently at version 1.0.0**
 
+<pre>
+  ######################################################################################################
+  ##      __  __                                      ____              __     __     _____           ##
+  ##     / / / /  ____     ____     ___     __  __   / __ \   ____     / /_   / /_   |__  /   _____   ##
+  ##    / /_/ /  / __ \   / __ \   / _ \   / / / /  / /_/ /  / __ \   / __/  / __/    /_ <   / ___/   ##
+  ##   / __  /  / /_/ /  / / / /  /  __/  / /_/ /  / ____/  / /_/ /  / /_   / /_    ___/ /  / /       ## 
+  ##  /_/ /_/   \____/  /_/ /_/   \___/   \__, /  /_/       \____/   \__/   \__/   /____/  /_/        ##
+  ##                                     /____/                                                       ## 
+  ###################################################################################################### 
+</pre>
+
 <p align="center"> 
 <a href="https://www.python.org/"><img alt="" src="https://img.shields.io/badge/python-3.11%2B-blue?logo=python&logoColor=88d4d7"/></a>
 <a href="https://pypi.org/project/requests/"><img alt="Dependency" src="https://img.shields.io/badge/pypi-dependency-orange?logo=pypi&logoColor=white"/></a>
 <a href="https://www.gnu.org/software/bash/"><img alt="" src="https://img.shields.io/badge/bash-5.0+-lightgrey?logo=gnu-bash&logoColor=white"/></a>
 <a href="https://www.json.org/"><img alt="" src="https://img.shields.io/badge/json-structured-lightblue?logo=json&logoColor=white"/></a>
 <a href="https://nmap.org/"><img alt="" src="https://img.shields.io/badge/nmap-Network%20Scnner-blue?logo=nmap&logoColor=white"/></a>
-<a href="https://www.openvas.org/"><img alt="" src="https://img.shields.io/badge/openvas-Vulnerability%20Scanner-green?logo=openvas&logoColor=white"/></a>
 <a href="https://cirt.net/Nikto2"><img alt="Nikto" src="https://img.shields.io/badge/Nikto-Web%20Server%20Scanner-89c3e4?logo=nikto&logoColor=white"/></a>
+<a href="https://wpscan.com/"><img alt="WPScan" src="https://img.shields.io/badge/WPScan-WordPress_Security_Scanner-09b585?logoColor=white"/></a>
 <a href="https://www.metasploit.com/"><img alt="" src="https://img.shields.io/badge/metasploit-framework-red?logo=metasploit&logoColor=white"/></a>
 <a href="https://developer.mozilla.org/en-US/docs/Web"><img alt="" src="https://img.shields.io/badge/web%20technology-HTML%2FCSS%2FJS-blue?logo=html5&logoColor=white"/></a>
 <a href="https://vercel.com/"><img alt="" src="https://img.shields.io/badge/vercel-deployment-black?logo=vercel&logoColor=white"/></a>
 <a href="https://www.mongodb.com/"><img alt="" src="https://img.shields.io/badge/mongoDB-Atlas-green?logo=mongodb&logoColor=white"/></a>
 <a href="https://www.kali.org/"><img alt="Kali Linux" src="https://img.shields.io/badge/Kali%20Linux-2024.4-blue?logo=kali-linux&logoColor=white"/></a>
+<a href="https://ubuntu.com/"><img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-24.04-orange?logo=ubuntu&logoColor=white"/></a>
 </p>
 
 ## Project Overview
